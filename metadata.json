@@ -1,0 +1,5 @@
+{
+  "name": "DeployMap",
+  "description": "A centralized project-email mapping system to track deployment-related emails.",
+  "requestFramePermissions": []
+}
